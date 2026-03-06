@@ -1,0 +1,45 @@
+# Flutter - not needed for backend image
+mobile/
+
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Env files - use platform env in production
+.env
+.env.*
+.env.local
+
+# Docs - not needed in image
+*.pdf
+
+# Node / Expo
+node_modules/
+.expo/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
